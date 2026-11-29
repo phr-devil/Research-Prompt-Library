@@ -19,6 +19,8 @@
 | Fig.2 结构设计、参考图、算法框架方案、科学蓝图 | [F11-A 文字方案](11_算法方框图的绘制/F11-A_科学结构设计与文字蓝图.md) | ChatGPT 输出可独立交接的 N/E/F 蓝图和必要隔离条件；作者确认一次 |
 | 已确认 Fig 蓝图、基础方框图、Codex HTML/SVG 指令 | [F11-B 基础绘图](11_算法方框图的绘制/F11-B_基础方框图_Codex指令生成.md) | ChatGPT 将完整科学方案、布局、N/E/F 关系和明确指定的 SVG Skill 写入自包含 Codex 指令；无需论文原文；生成基础 HTML/SVG 和 figure_structure.json |
 | 论文图设计感、版式增强、Robot Toast、SVG 插画、Codex | [F11-C 设计增强](11_算法方框图的绘制/F11-C_设计增强与SVG资产_Codex指令生成.md) | ChatGPT 给 Codex 参考图视觉 brief/可访问路径；先整体构图，允许视觉重排，核对结构基准，按需取 SVG |
+| 对话过长、结束旧对话、保存开发上下文、交接、第12类 | [H12-A 上下文保存](12_算法开发上下文交接与恢复/H12-A_结束对话与上下文保存.md) | 仅更新目标项目 HANDOFF.md 与 KNOWLEDGE.md，不扩展开发 |
+| 重启对话、读取 HANDOFF.md、恢复开发、第12类 | [H12-B 开发恢复](12_算法开发上下文交接与恢复/H12-B_重启对话与开发恢复.md) | 核对实际状态，按需检索 KNOWLEDGE.md，继承原授权 |
 | 其他资助、翻译、文档任务 | [根目录分类索引](README.md) | 不调用第08章全流程 |
 
 **跨仓库路由**：本库仅负责旧08/09等提示词与科研任务；PD-RW 已另建独立仓库（https://github.com/phr-devil/Problem-Data-Research-Workflow），使用该系统时应打开其 AGENTS.md / START.md。用户选研究组合不是下载、训练或投稿授权。

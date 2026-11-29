@@ -328,5 +328,21 @@
     "file": "11_算法方框图的绘制/F11-C_设计增强与SVG资产_Codex指令生成.md",
     "source_urls": [],
     "source_status": "Step 3 ChatGPT 提供具体视觉 brief；Codex 开放构图、复用主题及素材，强制生成 figure_final.html、figure_final.svg、原生可编辑 figure_final.drawio，保留冻结结构，进行科学/跨格式/实际尺寸/可编辑性验收；不设第四步。"
+  },
+  {
+    "id": "H12-A",
+    "name": "结束旧对话与上下文保存",
+    "group": "12_算法开发上下文交接与恢复",
+    "file": "12_算法开发上下文交接与恢复/H12-A_结束对话与上下文保存.md",
+    "source_urls": [],
+    "source_status": "本库原创：双文件交接，当前状态覆盖更新、长期知识增量去重；实际效果 NOT_MEASURED。"
+  },
+  {
+    "id": "H12-B",
+    "name": "重启对话与恢复开发",
+    "group": "12_算法开发上下文交接与恢复",
+    "file": "12_算法开发上下文交接与恢复/H12-B_重启对话与开发恢复.md",
+    "source_urls": [],
+    "source_status": "本库原创：读取 HANDOFF.md，按需检索 KNOWLEDGE.md 及原始证据，在真实授权内恢复开发；实际效果 NOT_MEASURED。"
   }
 ]
