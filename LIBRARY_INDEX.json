@@ -344,5 +344,25 @@
     "file": "12_算法开发上下文交接与恢复/H12-B_重启对话与开发恢复.md",
     "source_urls": [],
     "source_status": "本库原创：读取 HANDOFF.md，按需检索 KNOWLEDGE.md 及原始证据，在真实授权内恢复开发；实际效果 NOT_MEASURED。"
+  },
+  {
+    "id": "G13-A",
+    "name": "GitHub 科研项目整理与标准化交付",
+    "group": "13_GitHub科研项目整理与协作交付",
+    "file": "13_GitHub科研项目整理与协作交付/G13-A_GitHub科研项目整理.md",
+    "source_urls": [
+      "https://github.com/bsq415/research-rigor-skill",
+      "https://github.com/jurgendn/agent-skills/tree/main/skills/research-reasoning/theorem-and-claim-audit",
+      "https://github.com/ozak/replication-folder-template"
+    ],
+    "source_status": "本库原创整合：三个可选已安装 Skill 的协同分工、数学与算法证据映射及无损科研交付；联合运行与 Token 收益未实测。"
+  },
+  {
+    "id": "G13-B",
+    "name": "合作者及其 AI 读取 GitHub 科研项目",
+    "group": "13_GitHub科研项目整理与协作交付",
+    "file": "13_GitHub科研项目整理与协作交付/G13-B_合作者读取GitHub科研项目.md",
+    "source_urls": [],
+    "source_status": "本库原创：固定版本、按需读取、只读证据核对及科研理解报告；无需安装 Skill，真实效果未实测。"
   }
 ]
