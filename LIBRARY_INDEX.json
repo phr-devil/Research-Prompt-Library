@@ -355,7 +355,7 @@
       "https://github.com/jurgendn/agent-skills/tree/main/skills/research-reasoning/theorem-and-claim-audit",
       "https://github.com/ozak/replication-folder-template"
     ],
-    "source_status": "本库原创整合：三个可选已安装 Skill 的协同分工、数学与算法证据映射及无损科研交付；联合运行与 Token 收益未实测。"
+    "source_status": "G13 v2：三个已安装 Skill 限定调用、自包含 README/AGENTS 接收协议、manifest 合同、原始证据覆盖、固定远程快照与独立冷读验收；联合执行及 Token 收益未实测。"
   },
   {
     "id": "G13-B",
@@ -363,6 +363,6 @@
     "group": "13_GitHub科研项目整理与协作交付",
     "file": "13_GitHub科研项目整理与协作交付/G13-B_合作者读取GitHub科研项目.md",
     "source_urls": [],
-    "source_status": "本库原创：固定版本、按需读取、只读证据核对及科研理解报告；无需安装 Skill，真实效果未实测。"
+    "source_status": "G13 v2：仅 URL 优先，备用 Prompt 支持固定快照只读接收、覆盖与缺口报告；无需 Skill；辅助接收不得冒充独立冷读；实际效果未实测。"
   }
 ]
