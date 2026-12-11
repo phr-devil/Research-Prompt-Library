@@ -1,32 +1,44 @@
-# 11｜科研绘图：三步工作流
+# 11｜算法方框图：三步工作流（Style A）
 
-**科学蓝图 → 基础矢量图 → 全局设计与原生可编辑工程。** 用户依次向 ChatGPT 提供三组 Prompt：Step 1 输出蓝图，Step 2/3 输出可直接交给 Codex 的专项执行指令。仅 Step 1 需要一次科学确认，第三步内完成 Draw.io 及验收，不另设第四步。
+**科学信息筛选与结构蓝图 → 整体设计与矢量原型 → 精细优化与原生可编辑交付。**
+
+固定默认风格：**Style A / Minimalist Academic Flowchart（简洁学术流程型）**。白底、柔和配色、简洁方框、英文短标签、必要公式、清晰箭头和明确视觉主次。默认不添加装饰性插画；内容表达充分即停止。仅用户明确要求其他风格时例外。
+
+## 三步使用
 
 | 阶段 | 输入与执行 | 必要输出 |
 |---|---|---|
-| [F11-A｜科学蓝图与视觉构思](F11-A_科学结构设计与文字蓝图.md) | 已有科研材料/参考图 → ChatGPT → 用户确认 | Figure Profile、Message、N/E/F、Visual Encoding、Layout、Risks |
-| [F11-B｜基础结构与矢量实现](F11-B_基础方框图_Codex指令生成.md) | 已确认蓝图 → ChatGPT 自包含指令 → Codex | `figure_base.html`、`figure_base.svg`、`figure_structure.json`；预留原生可编辑性 |
-| [F11-C｜全局设计与可编辑交付](F11-C_设计增强与SVG资产_Codex指令生成.md) | 蓝图、基础图、结构文件、审美参考 → ChatGPT 指令 → Codex | **`figure_final.html`、`figure_final.svg`、`figure_final.drawio`**；保留冻结结构、按需布局/主题/源文件 |
+| [F11-A｜科学信息筛选与结构蓝图](F11-A_科学结构设计与文字蓝图.md) | 已有科研材料与参考图 → ChatGPT → 用户一次科学确认 | Figure Blueprint：Profile、Message、Content Selection、Scientific Contract、Visual Blueprint、Risks |
+| [F11-B｜整体设计与矢量原型](F11-B_基础方框图_Codex指令生成.md) | 已确认蓝图 → ChatGPT 自包含指令 → Codex | `figure_base.svg`、`figure_base.html`、`figure_structure.json`；第二步即完成良好构图 |
+| [F11-C｜精细优化与原生可编辑交付](F11-C_设计增强与SVG资产_Codex指令生成.md) | 蓝图、原型、冻结结构、参考图与反馈 → ChatGPT 指令 → Codex | **`figure_final.svg`、`figure_final.html`、`figure_final.drawio`**；保留科学合同 |
+
+## 三个主要 Skill
+
+按任务选择本地已安装版本，不强制全部调用，不自动下载额外 Skill。优先实际复用可执行函数、脚本和示例，不能把阅读说明等同于执行。
+
+| Skill | 用途 |
+|---|---|
+| [svg-primitives](https://github.com/neuromechanist/research-skills/tree/main/plugins/figures/skills/svg-primitives) | 程序化绘图、文字测量、箭头与几何验证 |
+| [svg-figure](https://github.com/neuromechanist/research-skills/tree/main/plugins/figures/skills/svg-figure) | 自由 SVG 实现、排版与编辑兼容 |
+| [figure-bible](https://github.com/neuromechanist/research-skills/tree/main/plugins/figures/skills/figure-bible) | 论文级配色、字体和视觉主题 |
+
+同仓库部分脚本依赖共享代码；安装时保留必要依赖，避免孤立复制目录。可按需调用其他已安装资源。Skill 的默认布局不决定图片构图。
 
 ## 使用原则
 
-- **科学与视觉解耦：** N/E/F 固定科学含义，不固定视觉对象数量、坐标和形状。允许共享连接、分组、标签、机制示意、公式和真实数据图；禁止虚构机制、因果和评价泄漏。P0 与已选 P1 保留；MUST_SHOW 可见表达，MUST_PRESERVE 遵守而不强制写字，OPTIONAL 按需，OMIT 不画。
-- **自适应图形类型：** 支持 Graphical Abstract、算法架构、机制、实验流程、概念框架及结果图，可组合形式。根据核心创新和最终期刊尺寸选择构图，不机械堆方框。
-- **上下文交接：** B 的指令完整转述蓝图和 Skill，无需 Codex 重读论文；C 必须给参考图可访问路径或具体视觉 brief，不能假设跨工具共享聊天。跨对话只交接确认蓝图和必要工程。
-- **设计与实现：** 先构图和层级，再配色与局部形状，最后按需插画。同一论文复用主题。共享视觉布局/生成数据，或由 Draw.io 原生布局输出 SVG/HTML；简单图不强制额外工程。蓝图是最高科学基准，B 校验 JSON 转录后冻结并记录校验值；C 选择唯一视觉实现源，所有格式同步生成。原 `figure_structure.json` 不改写，最终视觉映射另记，按图号独立目录避免混用。
-- **强制 Draw.io：** C 生成原生 `.drawio`，主要文字、节点、公式、数据图形可独立编辑，语义连接真实绑定；仅复杂局部插画允许内嵌 SVG，禁止整图单图片替代编辑工程。参考 [官方生成规范](https://www.drawio.com/docs/reference/diagram-generation/)。
-- **验收与 Token：** 科学交接、参数化几何、真实数值、跨格式一致性、目标字号、Draw.io 原生编辑及视觉联合检查。工具可用时实际渲染、打开图像分析、修复再预览；仅文件存在不算通过。总状态 PASS（必要检查全通过）/PARTIAL（文件生成但必要验证未执行）/FAIL（已知缺陷）/BLOCKED（关键条件缺失）。不自动安装工具链、不反复读论文或增加普通视觉审批；缺少 Draw.io 或未通过必要门禁不得 PASS。
+- **科学与视觉解耦：** MUST_SHOW 可见，MUST_PRESERVE 遵守但不必写出，OPTIONAL 按需，OMIT 不画。N/E/F 科学语义冻结，不固定视觉对象数量、坐标或形状。不得虚构因果、数据、公式及评价依赖。
+- **最少但充分：** 核心创新优先，辅助流程弱化，短标签优先；以留白、位置和视觉权重建立层级。避免多层矩形、强制等宽等高、机械标题栏及不必要连线；不以固定方框数量衡量质量。
+- **参考图优先：** 正面范例侧重清晰动线、克制配色与必要分组；反面范例为信息堆积、同权重卡片、重复边框和线路交叉。参考图有真实可读路径则读取，否则交接具体 Visual Brief。
+- **交接与执行：** B 输出并冻结科学合同，C 复用原型与源码，允许按需重构视觉；只在 A 进行一次科学确认。跨对话不要求重复提交论文。
+- **原生可编辑交付：** 采用唯一视觉实现源派生 SVG/HTML/Draw.io，保留主要对象原生编辑及真实连接绑定；不得将整图作为图片嵌入。参考 [Draw.io 官方生成规范](https://www.drawio.com/docs/reference/diagram-generation/)。
+- **验收：** 科学正确、视觉清楚、几何正确、实际渲染、原生可编辑、跨格式一致。集中修复后停止；未实际执行的检查如实报告，不以文件存在或 XML 合法代替验收。
 
-已有满意图或用户提供红框/箭头标注时，直接使用 C 的 REVISION MODE；定位问题、保留满意部分、清除批注、检查同类缺陷并同步最终格式，无须重新执行三步。
+已有满意图或用户提供修改标注时，直接使用 F11-C，优先保留满意部分并修复相关问题，无须重跑 A/B。不增设 F11-D。
 
-## 视觉规范与 SVG 资产（保留原样）
+## 保留的配色、素材及示例
 
-默认白底深字、细描边、适当圆角与留白，但不把这些作为强制形状。优先复用论文级 Figure Theme；没有时从 [科研配色 A/B/C 三方案](references/F11-C_科研配色方案_三套.md) 选择一套（默认 Paul Tol Pale），同一语义保持一致，不仅依靠颜色表达科学关系。
+- [科研配色 A/B/C 三方案](references/F11-C_科研配色方案_三套.md)：这里的 A/B/C 是配色方案，而非绘图风格选择。论文既定主题优先。
+- [完整 manifest](assets/manifest.json) · [版权与使用](assets/README.md) · [通用图标](assets/icons/README.md) · [Robot Toast](assets/robots/robot-toast/README.md)：默认不用装饰性素材，确有科学表达价值时才选用。
+- [render_demo.py](examples/render_demo.py)：基础 SVG 线性流程演示，不是完整 F11 实现或最终 Draw.io 交付证明。
 
-[完整 manifest](assets/manifest.json) · [版权与使用](assets/README.md) · [通用图标](assets/icons/README.md) · [Robot Toast](assets/robots/robot-toast/README.md)
-
-已批准的 **56 个**：Robot Toast 16、OpenMoji 4、Lucide 12、Tabler 12、Phosphor Duotone 12；SciSVG 未入库。仅 Step 3 定向选择有语义价值的素材。
-
-[render_demo.py](examples/render_demo.py) 是独立线性流程的基础 SVG 演示，不是完整 F11 实现，不生成最终 Draw.io，也不证明任何实际科研图已经通过验收。
-
-设计优先级：科学正确性、核心科研表达与目标尺寸可读性 ＞ 清晰构图和视觉叙事 ＞ 装饰。原生可编辑工程及一致性为最终交付门禁。
+本版重构保留原文件路径以兼容旧链接，更新文件内部阶段名称和执行规范。绘图效果仍须以实际科研图的新旧对照测试验证。
